@@ -1,0 +1,110 @@
+<!-- PAGE 10 -->
+
+<section class="page" id="doctor">
+
+    <div class="glass">
+
+        <h1>👩‍⚕️ Future Doctors</h1>
+
+        <p class="doctor-text">
+
+            Since MDCAT is delayed...
+            <br><br>
+
+            Consider this your official prescription.
+            <br><br>
+
+            💊 Take one evening off.
+            <br><br>
+
+            Laugh.<br>
+            Eat.<br>
+            Take pictures.<br>
+            Forget chemistry exists...
+            temporarily.
+            <br><br>
+
+            Every future doctor deserves a refresh before the final revision.
+
+        </p>
+
+        <h3>#FutureDoctors</h3>
+
+        <button class="next-btn" data-next="ending">
+            Continue
+        </button>
+
+    </div>
+
+</section>
+
+<!-- PAGE 11 -->
+
+<section class="page ending" id="ending">
+
+    <div class="glass end-card">
+
+        <h1 class="thanks">
+
+            Thank You
+            <br>
+            For Saying YES 💗
+
+        </h1>
+
+        <p class="ending-text">
+
+            I can't wait to celebrate
+
+            my
+
+            <span class="gold">
+
+                Last Teen Birthday
+
+            </span>
+
+            with my favorite girls.
+
+        </p>
+
+        <div class="signature">
+
+            Love,
+
+            <br><br>
+
+            <span>
+
+                Syeda Hiba
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Decorative Lilies -->
+
+<div class="corner lily-top-left">
+    🌸
+</div>
+
+<div class="corner lily-top-right">
+    🌸
+</div>
+
+<div class="corner lily-bottom-left">
+    🌸
+</div>
+
+<div class="corner lily-bottom-right">
+    🌸
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
